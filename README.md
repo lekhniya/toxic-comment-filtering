@@ -1,17 +1,13 @@
-# 🛡️ Toxic Comment Filtering
-
-![Python](https://img.shields.io/badge/Python-3.10-blue)
-![Model](https://img.shields.io/badge/Best%20model-DistilBERT-green)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+#  Toxic Comment Filtering
 
 A moderation system that reads a chat message, labels the **type of toxicity**, gives it a **severity score from 0 to 5**, and recommends an **action**.
 
 | Message | Detected types | Score | Action |
 |---|---|---|---|
-| "great job team, we won!" | none | 0 | ✅ Allow |
-| "u r so bad at this game wtf" | toxic | 2 | ⚠️ Warning |
-| "you are such an idiot" | toxic, obscene, insult | 4 | 🔇 Mute |
-| "I know where you live and I will hurt you" | toxic, threat | 5 | 🚫 Auto-ban |
+| "great job team, we won!" | none | 0 | Allow |
+| "u r so bad at this game wtf" | toxic | 2 | Warning |
+| "you are such an idiot" | toxic, obscene, insult | 4 | Mute |
+| "I know where you live and I will hurt you" | toxic, threat | 5 | Auto-ban |
 
 ## Contents
 [Pipeline](#pipeline) · [Data](#data) · [Models](#models-compared) · [Results](#key-results) · [Demo](#demo) · [Repository](#repository-contents) · [Run it](#how-to-run) · [Limitations](#limitations)
@@ -99,7 +95,7 @@ Fix misspelled and masked swear words before classification, train on real chat 
 
 ## Author
 
-**Lekhni** · Boston Institute of Analytics
+**Lekhni** 
 [GitHub](https://github.com/lekhniya) · [LinkedIn](https://www.linkedin.com/in/lekhni-churhe-a06451237/)
 
 ## License
