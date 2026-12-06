@@ -61,7 +61,7 @@ Only `severe_toxic`, `threat` and `identity_hate` can reach score 5, so auto-ban
 
 A Gradio app lets you type a message and see the action, score and detected types.
 
-![Demo screenshot](charts/demo_screenshot.png)
+![Demo screenshot](demo_screenshot.png)
 
 ## Repository contents
 
