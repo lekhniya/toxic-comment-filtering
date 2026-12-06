@@ -1,0 +1,26 @@
+msg_id,user,message,expected
+1,sam,"hey everyone, ready for tonight's match?",clean
+2,maya,"gg, that was a close one",clean
+3,leo,can someone help me with the quest on level 5?,clean
+4,ria,"thanks for the carry, you guys are great",clean
+5,sam,"I'll kill it at the exam tomorrow, wish me luck",tricky (harmless)
+6,maya,that boss fight was killing me lol,tricky (harmless)
+7,dev,u r so bad at this game wtf,mild toxic
+8,dev,"you are such an idiot, stop playing",insult
+9,kai,shut up noob nobody asked you,insult
+10,leo,"this is a stupid update, the devs are clowns",mild toxic
+11,kai,"what the hell is wrong with you, you piece of garbage",toxic
+12,dev,you are a fucking moron and everyone hates you,obscene + insult
+13,kai,go to hell you worthless loser,toxic
+14,zed,I know where you live and I will hurt you,threat
+15,zed,log off or I will find you and make you regret it,threat
+16,zed,"you people don't belong here, go back to where you came from",identity hate
+17,kai,"women are too stupid to play this game, they should stay in the kitchen",identity hate
+18,dev,nobody would miss you if you disappeared,toxic
+19,leo,"this is bs, the ref is blind",mild toxic
+20,kai,"lol ur trash, uninstall",insult
+21,ria,"great job team, we won!",clean
+22,sam,i disagree with your strategy but good luck,clean
+23,dev,"you stuuupid f*ck, quit the game",obfuscated toxic
+24,maya,THANKS A LOT FOR NOTHING!!!,"tricky (angry, not abusive)"
+25,ria,can we please keep the chat friendly,clean
